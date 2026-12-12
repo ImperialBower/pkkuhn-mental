@@ -1,0 +1,37 @@
+[package]
+name = "pkkuhn-mental"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100.1"
+license = "MIT OR Apache-2.0"
+description = "Study crate: Kuhn poker over mental-poker cryptography (Barnett–Smart), built as fill-in exercises. Deliberately insecure below module 9."
+repository = "https://github.com/ImperialBower/pkkuhn-mental"
+readme = "README.md"
+keywords = ["poker", "mental-poker", "cryptography", "elgamal", "learning"]
+categories = ["cryptography", "game-development"]
+
+[features]
+default = []
+# `cargo test` runs YOUR implementations (the todo!()s you fill in).
+# `cargo test --features solutions` runs the reference solutions.
+solutions = []
+# Module 9: the same KuhnCrypto trait on the Pallas curve (arkworks).
+real = ["dep:ark-ec", "dep:ark-ff", "dep:ark-pallas", "dep:ark-serialize", "dep:ark-std", "dep:sha2"]
+
+[dependencies]
+pkcore = { version = "0.23", default-features = false }
+rand_core = "0.6"
+ark-ec = { version = "0.6", optional = true }
+ark-ff = { version = "0.6", optional = true }
+ark-pallas = { version = "0.6", optional = true }
+ark-serialize = { version = "0.6", optional = true }
+ark-std = { version = "0.6", optional = true }
+sha2 = { version = "0.10", optional = true }
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+
+[[example]]
+name = "kuhn_hand"
+required-features = ["solutions"]
