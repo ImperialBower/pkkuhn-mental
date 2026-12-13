@@ -18,9 +18,9 @@
 > **Numbering.** Drafted 2026-12-12 against `pkkuhn-mental` @ `8158b5f`,
 > `pkmental` @ `ac72bc1` and pkcore `main` (crate 0.23.1). 79, 79a and 79b
 > exist in `pkcore/docs/epics/`; 79c was superseded by EPIC-82. 79d was
-> checked free in the local pkcore checkout on 2026-12-12. The number lives in
-> pkcore's EPIC namespace; this copy sits in `pkkuhn-mental/docs/` because
-> Phase 1 is work on this crate.
+> checked free on 2026-12-12. The canonical copy is pkcore's
+> `docs/epics/EPIC-79d_Adversarial_Kuhn.md`; this copy sits in
+> `pkkuhn-mental/docs/` because Phase 1 is work on this crate.
 
 > **Relationship to EPIC-79 / 79a.** EPIC-79's v1 is "play-money or
 > social-trust", and its Phase 6 parks dropout recovery. EPIC-79a hardens the
