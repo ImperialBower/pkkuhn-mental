@@ -7,6 +7,12 @@ updates:
     groups:
       cargo-minor-and-patch:
         update-types: ["minor", "patch"]
+    ignore:
+      # rand_core 0.10 cannot feed arkworks: ark-std 0.6 still pulls rand 0.8
+      # (rand_core 0.6), and module 9 passes our RNG into `Fr::rand`. Lift this
+      # once arkworks moves to rand_core 0.10.
+      - dependency-name: "rand_core"
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
