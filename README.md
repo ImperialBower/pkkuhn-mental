@@ -21,6 +21,16 @@ and to [pkmental](https://github.com/ImperialBower/pkmental).
 > constant time. Module 9 uses a real curve but is unreviewed. Never use any
 > of it for real stakes.
 
+## Roadmap
+
+- [`docs/EPIC-79d_Adversarial_Kuhn.md`](docs/EPIC-79d_Adversarial_Kuhn.md):
+  what must exist before two players who do not trust each other can play
+  Kuhn for play money. This crate stays the study crate and becomes the test
+  oracle. The adversarial code goes in a separate crate (working name
+  `pkkuhn`). Phase 1 lists fixes to this crate.
+- [`docs/EPIC-79d-A_Real_Money_Considerations.md`](docs/EPIC-79d-A_Real_Money_Considerations.md):
+  parked, reference only. This crate family is play money only, permanently.
+
 ## How to use
 
 ```bash

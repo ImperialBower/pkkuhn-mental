@@ -22,6 +22,18 @@ learner fills in, and the reference solution behind `--features solutions`.
 - Modules 0–8 are deliberately insecure (toy group, toy hash). Keep them
   inspectable; do not "harden" them.
 
+## Roadmap: EPIC-79d
+
+`docs/EPIC-79d_Adversarial_Kuhn.md` is the plan. Owner decisions (2026-12-12):
+
+- **Play money only, permanently.** No cash stakes, cash-out, bought chips or
+  prizes of monetary value. `docs/EPIC-79d-A_Real_Money_Considerations.md` is
+  parked reference, not a plan.
+- **Adversarial code goes in a separate crate** (working name `pkkuhn`), never
+  behind a feature flag here. This crate keeps `default = []`; it is the
+  oracle `pkkuhn` tests against (dev-dependency only).
+- Phase 1 of the EPIC (fixes to this crate) is the only part that lands here.
+
 ## Version consistency
 
 `.tool-versions`, `Cargo.toml`'s `rust-version`, `.github/workflows/ci.yaml`'s
