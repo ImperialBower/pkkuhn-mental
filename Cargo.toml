@@ -19,7 +19,7 @@ solutions = []
 real = ["dep:ark-ec", "dep:ark-ff", "dep:ark-pallas", "dep:ark-serialize", "dep:ark-std", "dep:sha2"]
 
 [dependencies]
-pkcore = { version = "0.23", default-features = false }
+pkcore = { version = "0.25", default-features = false }
 rand_core = "0.6"
 ark-ec = { version = "0.6", optional = true }
 ark-ff = { version = "0.6", optional = true }
